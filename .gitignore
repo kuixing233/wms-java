@@ -1,0 +1,47 @@
+## IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+rebel.xml
+.vscode/
+.project
+.classpath
+.settings/
+.factorypath
+.apt_generated/
+.springBeans
+.sts4-cache/
+
+## Maven / Java
+target/
+build/
+*.class
+*.log
+logs/
+
+## OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## Local / temp
+*.local
+.env
+*.orig
+*.rej
+*.ymlbackup
+*.bak
+*.tmp
+*.swp
+*.lck
+derby.log
+
+## Node (if any)
+node_modules/
+**/*.lock
+
+## VCS / misc
+.svn/
+os_del.cmd
+os_del_doc.cmd
